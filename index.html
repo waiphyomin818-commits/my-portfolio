@@ -1,0 +1,1808 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wai Phyo Min | Education for Diversity &amp; Inclusion E-Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        sun: {
+                            50: '#fffdf7',
+                            100: '#fbf3de',
+                            200: '#f5e2b8',
+                            300: '#edc87d',
+                            400: '#e2a343',
+                            500: '#c97b1e',
+                            600: '#a45d10',
+                            700: '#7b410a',
+                        },
+                        espresso: {
+                            50: '#faf6ef',
+                            100: '#f2e9d9',
+                            200: '#e2d2b7',
+                            500: '#8a7052',
+                            600: '#655038',
+                            700: '#463522',
+                            800: '#2e2114',
+                            900: '#1f150c',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Times New Roman"', 'Times', 'serif'],
+                        sans: ['"Times New Roman"', 'Times', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body, button, input, textarea, select {
+            font-family: "Times New Roman", Times, serif !important;
+        }
+
+        /* =========================================
+           WARM SUNSHINE & MOVING SUNLIGHT BEAMS
+           ========================================= */
+        body {
+            background: linear-gradient(135deg, #fdf6e4 0%, #f7e6c2 48%, #f1d7a4 100%);
+        }
+
+        .sunlight-stage {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+        }
+
+        .sun-source {
+            position: absolute;
+            top: -22%;
+            left: -12%;
+            width: 62vw;
+            height: 62vw;
+            background: radial-gradient(circle, rgba(255, 252, 232, 0.95) 0%, rgba(247, 202, 102, 0.42) 38%, rgba(226, 152, 52, 0.14) 64%, transparent 78%);
+            animation: sunWarmPulse 9s ease-in-out infinite alternate;
+        }
+
+        @keyframes sunWarmPulse {
+            0% { transform: scale(1); opacity: 0.9; }
+            100% { transform: scale(1.12); opacity: 1; }
+        }
+
+        .ray-beam {
+            position: absolute;
+            top: -40%;
+            height: 200%;
+            transform-origin: top center;
+            will-change: transform, opacity;
+        }
+
+        .ray-1 {
+            left: 2%;
+            width: 15vw;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 252, 235, 0.85) 35%, rgba(245, 191, 84, 0.28) 68%, transparent 100%);
+            animation: raySweepA 13s ease-in-out infinite alternate;
+        }
+        .ray-2 {
+            left: 22%;
+            width: 24vw;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 249, 224, 0.78) 42%, rgba(235, 174, 68, 0.24) 72%, transparent 100%);
+            animation: raySweepB 17s ease-in-out infinite alternate;
+        }
+        .ray-3 {
+            left: 50%;
+            width: 11vw;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 253, 240, 0.82) 50%, rgba(240, 184, 78, 0.20) 80%, transparent 100%);
+            animation: raySweepA 11s ease-in-out infinite alternate-reverse;
+        }
+        .ray-4 {
+            left: 68%;
+            width: 19vw;
+            background: linear-gradient(90deg, transparent 0%, rgba(255, 246, 214, 0.68) 45%, rgba(222, 154, 52, 0.18) 76%, transparent 100%);
+            animation: raySweepB 20s ease-in-out infinite alternate-reverse;
+        }
+
+        @keyframes raySweepA {
+            0% { transform: rotate(-35deg) translateX(-4vw); opacity: 0.72; }
+            50% { opacity: 1; }
+            100% { transform: rotate(-28deg) translateX(6vw); opacity: 0.82; }
+        }
+
+        @keyframes raySweepB {
+            0% { transform: rotate(-29deg) translateX(5vw); opacity: 0.82; }
+            50% { opacity: 1; }
+            100% { transform: rotate(-36deg) translateX(-5vw); opacity: 0.68; }
+        }
+
+        /* =========================================
+           ADVANCED SWIRLING BUTTON MOVEMENTS
+           ========================================= */
+        @keyframes swirlRotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes swirlCounter {
+            0% { transform: rotate(360deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.08); }
+            100% { transform: rotate(0deg) scale(1); }
+        }
+
+        .swirl-btn {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            padding: 2px;
+            border-radius: 0.65rem;
+            background: #7b410a;
+            transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                        box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+            cursor: pointer;
+        }
+        .swirl-btn::before {
+            content: '';
+            position: absolute;
+            width: 240%;
+            height: 240%;
+            top: -70%;
+            left: -70%;
+            background: conic-gradient(from 0deg, #7b410a 0deg, #f5c869 75deg, #fff5d4 110deg, #c97b1e 190deg, #463522 270deg, #f5c869 330deg, #7b410a 360deg);
+            animation: swirlRotate 4.5s linear infinite;
+            opacity: 0.75;
+            transition: opacity 0.25s ease;
+        }
+        .swirl-btn:hover::before {
+            animation-duration: 1.4s;
+            opacity: 1;
+        }
+        .swirl-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 26px -8px rgba(164, 93, 16, 0.45);
+        }
+        .swirl-btn:active {
+            transform: translateY(0) scale(0.97);
+        }
+        .swirl-btn-inner {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            border-radius: 0.55rem;
+            background: #2e2114;
+            color: #fffdf7;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.55rem;
+            padding: 0.65rem 1.25rem;
+            overflow: hidden;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .swirl-btn:hover .swirl-btn-inner {
+            background: #3d2b18;
+        }
+        .swirl-btn-light .swirl-btn-inner {
+            background: #fffdf7;
+            color: #2e2114;
+        }
+        .swirl-btn-light:hover .swirl-btn-inner {
+            background: #fbf3de;
+        }
+
+        .swirl-btn-inner::after {
+            content: '';
+            position: absolute;
+            width: 160%;
+            height: 160%;
+            top: -30%;
+            left: -175%;
+            background: radial-gradient(circle, rgba(255, 240, 190, 0.45) 0%, rgba(226, 163, 67, 0.15) 45%, transparent 70%);
+            transform: rotate(0deg);
+            transition: left 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s ease;
+            pointer-events: none;
+        }
+        .swirl-btn:hover .swirl-btn-inner::after {
+            left: 95%;
+            transform: rotate(180deg);
+        }
+
+        /* Swirling Homepage 3-Block Cards & Available Mind-Map Nodes */
+        .main-block-wrap,
+        .swirl-node-wrap {
+            position: relative;
+            border-radius: 0.9rem;
+            padding: 2px;
+            overflow: hidden;
+            background: #e2d2b7;
+            transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+                        box-shadow 0.32s cubic-bezier(0.16, 1, 0.3, 1),
+                        opacity 0.3s ease;
+        }
+        .main-block-wrap::before,
+        .swirl-node-wrap::before {
+            content: '';
+            position: absolute;
+            width: 240%;
+            height: 240%;
+            top: -70%;
+            left: -70%;
+            background: conic-gradient(from 0deg, transparent 0deg, #d98a26 65deg, #fff3cc 115deg, #a45d10 175deg, transparent 230deg, #edc87d 305deg, transparent 360deg);
+            animation: swirlRotate 6s linear infinite;
+            opacity: 0.45;
+            transition: opacity 0.3s ease;
+        }
+        .main-block-wrap:hover::before,
+        .swirl-node-wrap:hover::before {
+            animation-duration: 1.6s;
+            opacity: 1;
+        }
+        .swirl-node-wrap:hover {
+            transform: translateX(4px) translateY(-2px);
+            box-shadow: 0 18px 34px -12px rgba(123, 65, 10, 0.32);
+        }
+        .main-block-wrap:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 24px 42px -14px rgba(123, 65, 10, 0.32);
+        }
+
+        .main-block-face,
+        .swirl-node-face {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            border-radius: 0.8rem;
+            background: #fffdf7;
+            overflow: hidden;
+        }
+
+        .icon-swirl-ring {
+            position: relative;
+        }
+        .icon-swirl-ring::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 9999px;
+            border: 1.5px dashed rgba(201, 123, 30, 0.55);
+            transition: transform 0.6s ease, border-color 0.3s ease;
+        }
+        .main-block-wrap:hover .icon-swirl-ring::before {
+            animation: swirlCounter 2.2s linear infinite;
+            border-color: #c97b1e;
+        }
+        .main-block-wrap:hover .icon-swirl-glyph {
+            transform: rotate(360deg) scale(1.1);
+            transition: transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .icon-swirl-glyph {
+            transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        /* =========================================
+           PAPER AIRPLANE PHOTO DELIVERY ANIMATION
+           ========================================= */
+        .photo-delivery-stage {
+            position: relative;
+            overflow: visible;
+        }
+
+        @keyframes photoSlideIn {
+            0% {
+                opacity: 0;
+                transform: translate(-115%, -42px) rotate(-9deg) scale(0.84);
+            }
+            65% {
+                opacity: 1;
+                transform: translate(3%, 2px) rotate(1.2deg) scale(1.01);
+            }
+            82% {
+                opacity: 1;
+                transform: translate(-1%, 0px) rotate(-0.5deg) scale(1);
+            }
+            100% {
+                opacity: 1;
+                transform: translate(0, 0) rotate(0deg) scale(1);
+            }
+        }
+
+        @keyframes paperPlaneFly {
+            0% {
+                opacity: 0;
+                transform: translate(-170px, -65px) rotate(18deg) scale(0.8);
+            }
+            15% {
+                opacity: 1;
+                transform: translate(-80px, -30px) rotate(14deg) scale(1);
+            }
+            66% {
+                opacity: 1;
+                transform: translate(118px, 16px) rotate(6deg) scale(1.06);
+            }
+            82% {
+                opacity: 1;
+                transform: translate(168px, -22px) rotate(-18deg) scale(0.98);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(240px, -110px) rotate(-32deg) scale(0.7);
+            }
+        }
+
+        @keyframes trailDraw {
+            0% {
+                stroke-dashoffset: 380;
+                opacity: 0;
+            }
+            20% {
+                opacity: 0.85;
+            }
+            75% {
+                stroke-dashoffset: 0;
+                opacity: 0.7;
+            }
+            100% {
+                stroke-dashoffset: -120;
+                opacity: 0;
+            }
+        }
+
+        @keyframes frameLockFlash {
+            0%, 62% {
+                box-shadow: 0 0 0 0 rgba(201, 123, 30, 0);
+                border-color: #e2d2b7;
+            }
+            76% {
+                box-shadow: 0 0 0 6px rgba(226, 163, 67, 0.38);
+                border-color: #c97b1e;
+            }
+            100% {
+                box-shadow: 0 10px 26px -10px rgba(46, 33, 20, 0.25);
+                border-color: #c97b1e;
+            }
+        }
+
+        .is-flying .photo-card-slide {
+            animation: photoSlideIn 1.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .is-flying .paper-plane-actor {
+            animation: paperPlaneFly 1.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        .is-flying .flight-trail-path {
+            stroke-dasharray: 380;
+            stroke-dashoffset: 380;
+            animation: trailDraw 1.65s ease-out forwards;
+        }
+        .is-flying .photo-placeholder-frame {
+            animation: frameLockFlash 1.65s ease-out forwards;
+        }
+
+        /* =========================================
+           MIND MAP ARROW STYLING
+           ========================================= */
+        .mindmap-path {
+            transition: stroke 0.22s ease, stroke-width 0.22s ease, opacity 0.25s ease;
+        }
+        .mindmap-node {
+            transition: opacity 0.28s ease, transform 0.28s ease, border-color 0.25s ease;
+        }
+        .diagram-dimmed {
+            opacity: 0.28 !important;
+        }
+
+        /* =========================================
+           NAV, PAGE TRANSITIONS & REVEALS
+           ========================================= */
+        .nav-link {
+            position: relative;
+            padding-bottom: 2px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 100%;
+            height: 2px;
+            background-color: #c97b1e;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .nav-link:hover::after,
+        .nav-link.active::after {
+            transform: scaleX(1);
+        }
+        .nav-link.active {
+            color: #a45d10;
+        }
+
+        @keyframes sharpSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(16px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .page-view.active-page {
+            animation: sharpSlideIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html { scroll-behavior: auto; }
+            .sun-source,
+            .ray-beam,
+            .swirl-btn::before,
+            .main-block-wrap::before,
+            .swirl-node-wrap::before,
+            .page-view.active-page,
+            .is-flying .photo-card-slide,
+            .is-flying .paper-plane-actor,
+            .is-flying .flight-trail-path,
+            .is-flying .photo-placeholder-frame {
+                animation: none !important;
+            }
+            .photo-card-slide {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .paper-plane-actor {
+                display: none !important;
+            }
+            .reveal {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-espresso-900 antialiased min-h-screen flex flex-col justify-between overflow-x-hidden relative">
+
+    <!-- WARM MOVING SUNLIGHT RAYS BACKGROUND -->
+    <div id="sunlightStage" aria-hidden="true" class="sunlight-stage">
+        <div class="sun-source"></div>
+        <div class="ray-beam ray-1"></div>
+        <div class="ray-beam ray-2"></div>
+        <div class="ray-beam ray-3"></div>
+        <div class="ray-beam ray-4"></div>
+        <canvas id="sunDustCanvas" class="absolute inset-0 w-full h-full"></canvas>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scrollProgress" aria-hidden="true" class="fixed top-0 left-0 h-[3px] w-0 bg-gradient-to-r from-sun-700 via-sun-500 to-sun-300 z-50 transition-[width] duration-75 ease-out"></div>
+
+    <!-- Toast Notification -->
+    <div id="toastNotification" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none bg-espresso-900 text-sun-50 px-5 py-3 rounded-xl shadow-xl flex items-center space-x-3 text-xs font-medium">
+        <i class="fa-solid fa-circle-check text-sun-300"></i>
+        <span id="toastMessage">Notification</span>
+    </div>
+
+    <!-- HEADER NAVIGATION -->
+    <header class="sticky top-0 z-40 bg-sun-50/95 border-b border-espresso-200 shadow-[0_2px_14px_rgba(123,65,10,0.06)]">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <a href="#home" onclick="navigateTo('home'); return false;" class="flex items-center space-x-3 group">
+                <div class="w-9 h-9 rounded-lg bg-espresso-900 text-sun-300 flex items-center justify-center font-bold text-sm tracking-tight shadow-sm transition-transform duration-300 group-hover:rotate-12 group-hover:scale-105">
+                    WPM
+                </div>
+                <div>
+                    <span class="block font-bold text-sm tracking-tight text-espresso-900">Wai Phyo Min</span>
+                    <span class="block text-[11px] text-espresso-500">EDI &bull; Masaryk University</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav -->
+            <nav aria-label="Primary navigation" class="hidden md:flex items-center space-x-7 text-xs font-bold uppercase tracking-wider text-espresso-700">
+                <a href="#home" data-page="home" onclick="navigateTo('home'); return false;" class="nav-link active hover:text-sun-600 transition-colors">Home</a>
+                <a href="#about" data-page="about" onclick="navigateTo('about'); return false;" class="nav-link hover:text-sun-600 transition-colors">About Me</a>
+                <a href="#academics" data-page="academics" onclick="navigateTo('academics'); return false;" class="nav-link hover:text-sun-600 transition-colors">Academics</a>
+                <a href="#goals" data-page="goals" onclick="navigateTo('goals'); return false;" class="nav-link hover:text-sun-600 transition-colors">Future Goals</a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobileMenuBtn" type="button" aria-label="Open menu" class="md:hidden w-9 h-8 rounded-lg border border-espresso-200 flex items-center justify-center text-espresso-800">
+                <i class="fa-solid fa-bars text-xs"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Dropdown -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-espresso-200 bg-sun-50 px-4 py-3 space-y-2 text-xs font-bold uppercase tracking-wider">
+            <a href="#home" data-page="home" onclick="navigateTo('home'); toggleMobileMenu(false); return false;" class="block py-2 text-espresso-800 hover:text-sun-600">Home</a>
+            <a href="#about" data-page="about" onclick="navigateTo('about'); toggleMobileMenu(false); return false;" class="block py-2 text-espresso-800 hover:text-sun-600">About Me</a>
+            <a href="#academics" data-page="academics" onclick="navigateTo('academics'); toggleMobileMenu(false); return false;" class="block py-2 text-espresso-800 hover:text-sun-600">Academics</a>
+            <a href="#goals" data-page="goals" onclick="navigateTo('goals'); toggleMobileMenu(false); return false;" class="block py-2 text-espresso-800 hover:text-sun-600">Future Goals</a>
+        </div>
+    </header>
+
+    <main class="relative z-10 max-w-6xl w-full mx-auto px-4 sm:px-6 py-12 flex-1 flex flex-col justify-center">
+
+        <!-- =========================================================
+             HOMEPAGE: STRICTLY TITLE + THE 3 SWIRLING BLOCKS ONLY
+             ========================================================= -->
+        <section id="page-home" class="page-view active-page space-y-10 my-auto">
+
+            <!-- Clean Title Header -->
+            <div class="max-w-3xl space-y-3">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-md bg-espresso-900 text-sun-300 text-[11px] font-bold uppercase tracking-widest shadow-sm">
+                    <i class="fa-solid fa-sun text-[10px]"></i>
+                    <span>Masaryk University &bull; Education for Diversity &amp; Inclusion</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-bold tracking-tight text-espresso-900 leading-tight">
+                    Wai Phyo Min
+                </h1>
+                <p class="text-sm sm:text-base text-espresso-700">
+                    B.Ed. E-Portfolio &mdash; Select a section below to explore my profile, academic work, or future career goals.
+                </p>
+            </div>
+
+            <!-- THE 3 SWIRLING BLOCKS -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+                <!-- Block 1: About Me -->
+                <button type="button" onclick="navigateTo('about')" class="main-block-wrap text-left cursor-pointer group">
+                    <div class="main-block-face p-8 flex flex-col justify-between min-h-[260px]">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-widest text-sun-600">01</span>
+                                <div class="icon-swirl-ring w-11 h-11 rounded-full bg-sun-100 text-espresso-900 flex items-center justify-center">
+                                    <i class="fa-solid fa-user text-base icon-swirl-glyph"></i>
+                                </div>
+                            </div>
+
+                            <h2 class="text-2xl font-bold text-espresso-900 mt-6 tracking-tight">
+                                About Me
+                            </h2>
+                            <p class="text-xs sm:text-sm text-espresso-600 mt-2 leading-relaxed">
+                                Profile photo, personal background, upcoming strengths, and contact details.
+                            </p>
+                        </div>
+
+                        <div class="mt-8 pt-4 border-t border-espresso-100 flex items-center justify-between text-xs font-bold uppercase tracking-widest text-espresso-900 group-hover:text-sun-600 transition-colors">
+                            <span>Open Section</span>
+                            <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-2"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Block 2: Academics -->
+                <button type="button" onclick="navigateTo('academics')" class="main-block-wrap text-left cursor-pointer group">
+                    <div class="main-block-face p-8 flex flex-col justify-between min-h-[260px]">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-widest text-sun-600">02</span>
+                                <div class="icon-swirl-ring w-11 h-11 rounded-full bg-sun-100 text-espresso-900 flex items-center justify-center">
+                                    <i class="fa-solid fa-book-open text-base icon-swirl-glyph"></i>
+                                </div>
+                            </div>
+
+                            <h2 class="text-2xl font-bold text-espresso-900 mt-6 tracking-tight">
+                                Academics
+                            </h2>
+                            <p class="text-xs sm:text-sm text-espresso-600 mt-2 leading-relaxed">
+                                Course arrow mind map linking completed PDF journals and upcoming curriculum.
+                            </p>
+                        </div>
+
+                        <div class="mt-8 pt-4 border-t border-espresso-100 flex items-center justify-between text-xs font-bold uppercase tracking-widest text-espresso-900 group-hover:text-sun-600 transition-colors">
+                            <span>Open Section</span>
+                            <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-2"></i>
+                        </div>
+                    </div>
+                </button>
+
+                <!-- Block 3: Future Goals -->
+                <button type="button" onclick="navigateTo('goals')" class="main-block-wrap text-left cursor-pointer group">
+                    <div class="main-block-face p-8 flex flex-col justify-between min-h-[260px]">
+                        <div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-bold uppercase tracking-widest text-sun-600">03</span>
+                                <div class="icon-swirl-ring w-11 h-11 rounded-full bg-sun-100 text-espresso-900 flex items-center justify-center">
+                                    <i class="fa-solid fa-compass text-base icon-swirl-glyph"></i>
+                                </div>
+                            </div>
+
+                            <h2 class="text-2xl font-bold text-espresso-900 mt-6 tracking-tight">
+                                Future Goals
+                            </h2>
+                            <p class="text-xs sm:text-sm text-espresso-600 mt-2 leading-relaxed">
+                                Career ambitions, short- and long-term plans, and readiness for future roles.
+                            </p>
+                        </div>
+
+                        <div class="mt-8 pt-4 border-t border-espresso-100 flex items-center justify-between text-xs font-bold uppercase tracking-widest text-espresso-900 group-hover:text-sun-600 transition-colors">
+                            <span>Open Section</span>
+                            <i class="fa-solid fa-arrow-right transition-transform duration-300 group-hover:translate-x-2"></i>
+                        </div>
+                    </div>
+                </button>
+
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 1: ABOUT ME (PHOTO WITH PAPER AIRPLANE + CONTACTS + BIO)
+             ========================================================= -->
+        <section id="page-about" class="page-view hidden space-y-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-sun-50 rounded-xl px-5 py-3.5 border border-espresso-200 shadow-sm">
+                <button type="button" onclick="navigateTo('home')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sun-600 hover:text-espresso-900 transition">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Back to Home</span>
+                </button>
+                <span class="text-xs font-bold uppercase tracking-widest text-espresso-500">01 &bull; About Me</span>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Column: Paper Airplane Photo Placeholder & Contacts (Email, Languages, Location ONLY) -->
+                <div class="lg:col-span-5 bg-sun-50 rounded-xl p-6 border border-espresso-200 shadow-sm space-y-5">
+
+                    <!-- PHOTO PLACEHOLDER WITH PAPER AIRPLANE DELIVERY -->
+                    <div id="photoDeliveryStage" class="photo-delivery-stage flex flex-col items-center">
+                        <!-- Curved Flight Trail SVG -->
+                        <svg aria-hidden="true" class="pointer-events-none absolute -top-10 -left-10 w-[130%] h-[130%] z-20 overflow-visible" viewBox="0 0 360 280" fill="none">
+                            <path class="flight-trail-path" d="M -30 35 Q 90 10, 175 115 T 355 25" stroke="#c97b1e" stroke-width="2" stroke-dasharray="6 6" stroke-linecap="round" />
+                        </svg>
+
+                        <!-- Paper Airplane SVG Actor -->
+                        <div aria-hidden="true" class="paper-plane-actor pointer-events-none absolute top-4 left-6 z-30 drop-shadow-md">
+                            <svg width="54" height="54" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="6,30 58,12 28,42" fill="#fffdf7" stroke="#7b410a" stroke-width="2" stroke-linejoin="round" />
+                                <polygon points="28,42 58,12 38,54" fill="#f5e2b8" stroke="#7b410a" stroke-width="2" stroke-linejoin="round" />
+                                <polygon points="28,42 35,48 25,54" fill="#d98a26" stroke="#7b410a" stroke-width="1.8" stroke-linejoin="round" />
+                                <line x1="28" y1="42" x2="58" y2="12" stroke="#a45d10" stroke-width="1.5" />
+                            </svg>
+                        </div>
+
+                        <!-- Target Placeholder Frame -->
+                        <div class="photo-placeholder-frame relative w-full aspect-[4/3] rounded-xl border-2 border-dashed border-espresso-200 bg-sun-100/70 p-1.5 overflow-hidden">
+                            <div class="photo-card-slide w-full h-full rounded-lg overflow-hidden bg-espresso-100 relative shadow-sm">
+                                <img src="./wpm.jpeg" alt="Wai Phyo Min in Brno" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');" class="w-full h-full object-cover object-[50%_85%] transition-transform duration-700 hover:scale-105">
+                                <div class="hidden w-full h-full flex flex-col items-center justify-center p-4 text-center text-espresso-500">
+                                    <i class="fa-solid fa-user-tie text-4xl mb-2 text-sun-500"></i>
+                                    <span class="text-xs font-bold uppercase tracking-wider">Place wpm.jpeg here</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="w-full flex items-center justify-between mt-3">
+                            <div>
+                                <h2 class="text-xl font-bold text-espresso-900">Wai Phyo Min</h2>
+                                <p class="text-xs font-semibold text-sun-600">B.Ed. Student &bull; EDI Program</p>
+                            </div>
+                            <button type="button" onclick="replayPhotoFlight()" title="Replay paper airplane delivery" class="px-2.5 py-1 rounded-md border border-espresso-200 bg-sun-100 hover:bg-sun-200 text-[10px] font-bold uppercase tracking-wider text-espresso-700 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-paper-plane text-[10px] text-sun-600"></i>
+                                <span>Replay Flight</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Contact Information (Email, Languages, Location ONLY) -->
+                    <div class="pt-4 border-t border-espresso-100 space-y-3.5 text-xs">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-sun-100 text-sun-600 flex items-center justify-center">
+                                <i class="fa-solid fa-envelope text-xs"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] text-espresso-500 uppercase font-bold">Email</span>
+                                <a href="mailto:waiphyomin818@gmail.com" class="font-semibold text-espresso-900 hover:text-sun-600 break-all">waiphyomin818@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-sun-100 text-sun-600 flex items-center justify-center">
+                                <i class="fa-solid fa-language text-xs"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] text-espresso-500 uppercase font-bold">Languages</span>
+                                <span class="font-semibold text-espresso-900">Burmese, English</span>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-sun-100 text-sun-600 flex items-center justify-center">
+                                <i class="fa-solid fa-location-dot text-xs"></i>
+                            </div>
+                            <div>
+                                <span class="block text-[10px] text-espresso-500 uppercase font-bold">Location</span>
+                                <span class="font-semibold text-espresso-900">Brno, Czech Republic</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row gap-2.5">
+                        <a href="mailto:waiphyomin818@gmail.com" class="swirl-btn flex-1">
+                            <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                                <i class="fa-solid fa-paper-plane text-xs"></i>
+                                <span>Send Email</span>
+                            </span>
+                        </a>
+                        <button type="button" onclick="copyEmail('waiphyomin818@gmail.com')" class="swirl-btn swirl-btn-light flex-1">
+                            <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy Email</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column: Descriptions & Locked Key Strengths -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="bg-sun-50 rounded-xl p-6 sm:p-9 border border-espresso-200 shadow-sm space-y-4">
+                        <span class="text-xs font-bold uppercase tracking-widest text-sun-600">Biography &amp; Pedagogical Approach</span>
+                        <h1 class="text-2xl sm:text-3xl font-bold text-espresso-900">
+                            I am Wai Phyo Min, an EDI undergraduate committed to practical, inclusive education.
+                        </h1>
+                        <p class="text-sm text-espresso-800 leading-relaxed">
+                            I am currently studying in the <strong>Education for Diversity and Inclusion (B.Ed.)</strong> program at Masaryk University in Brno, Czech Republic. My academic focus centers on building structured, supportive learning environments where students from diverse cultural, linguistic, and socioeconomic backgrounds can succeed equally.
+                        </p>
+                        <p class="text-sm text-espresso-700 leading-relaxed">
+                            Through hands-on school observations, collaborative teamwork, and research into inclusive pedagogy, I aim to translate educational theory into dependable classroom practice. I bring discipline, cross-cultural adaptability, and strong problem-solving skills to teaching assistantship roles, youth mentorship, and educational organizations.
+                        </p>
+                    </div>
+
+                    <!-- KEY STRENGTHS FOR EMPLOYERS (LOCKED / COMING SOON) -->
+                    <div class="reveal bg-espresso-50/90 rounded-xl p-6 sm:p-9 border border-dashed border-espresso-200 shadow-sm space-y-5 relative overflow-hidden">
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <div>
+                                <span class="text-xs font-bold uppercase tracking-widest text-espresso-500">Professional Profile</span>
+                                <h2 class="text-xl font-bold text-espresso-800 mt-1">Key Strengths for Schools &amp; Employers</h2>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-sun-100 border border-espresso-200 text-[11px] font-bold uppercase tracking-wider text-sun-700">
+                                <i class="fa-solid fa-lock text-[10px]"></i>
+                                <span>Coming Soon</span>
+                            </span>
+                        </div>
+
+                        <p class="text-xs text-espresso-600 leading-relaxed">
+                            This section will unlock as practical teaching assistantships, fieldwork evaluations, and professional competencies are completed during the degree program.
+                        </p>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 opacity-70 select-none">
+                            <div class="p-4 rounded-lg bg-sun-50/70 border border-dashed border-espresso-200 flex items-center justify-between gap-3">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-espresso-500">Competency 01</span>
+                                    <span class="block font-bold text-sm text-espresso-700 mt-0.5">Classroom Support &amp; Tutoring</span>
+                                </div>
+                                <i class="fa-solid fa-lock text-espresso-500 text-xs"></i>
+                            </div>
+                            <div class="p-4 rounded-lg bg-sun-50/70 border border-dashed border-espresso-200 flex items-center justify-between gap-3">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-espresso-500">Competency 02</span>
+                                    <span class="block font-bold text-sm text-espresso-700 mt-0.5">Cross-Cultural Communication</span>
+                                </div>
+                                <i class="fa-solid fa-lock text-espresso-500 text-xs"></i>
+                            </div>
+                            <div class="p-4 rounded-lg bg-sun-50/70 border border-dashed border-espresso-200 flex items-center justify-between gap-3">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-espresso-500">Competency 03</span>
+                                    <span class="block font-bold text-sm text-espresso-700 mt-0.5">Analytical Observation</span>
+                                </div>
+                                <i class="fa-solid fa-lock text-espresso-500 text-xs"></i>
+                            </div>
+                            <div class="p-4 rounded-lg bg-sun-50/70 border border-dashed border-espresso-200 flex items-center justify-between gap-3">
+                                <div>
+                                    <span class="block text-[10px] font-bold uppercase tracking-wider text-espresso-500">Competency 04</span>
+                                    <span class="block font-bold text-sm text-espresso-700 mt-0.5">Project Execution</span>
+                                </div>
+                                <i class="fa-solid fa-lock text-espresso-500 text-xs"></i>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap justify-between gap-3">
+                        <button type="button" onclick="navigateTo('home')" class="swirl-btn swirl-btn-light">
+                            <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                                &larr; Home
+                            </span>
+                        </button>
+                        <button type="button" onclick="navigateTo('academics')" class="swirl-btn">
+                            <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                                Next: Academics &rarr;
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 2: ACADEMICS (DIRECT LEFT-TO-RIGHT ARROW MIND MAP)
+             Courses (left) --(arrows)--> 
+        <section id="page-academics" class="page-view hidden space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-sun-50 rounded-xl px-5 py-3.5 border border-espresso-200 shadow-sm">
+                <button type="button" onclick="navigateTo('home')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sun-600 hover:text-espresso-900 transition">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Back to Home</span>
+                </button>
+                <span class="text-xs font-bold uppercase tracking-widest text-espresso-500">02 &bull; Academics</span>
+            </div>
+
+            <!-- Header & Focus Filter -->
+            <div class="bg-sun-50 rounded-xl px-6 py-5 border border-espresso-200 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-sun-600">Masaryk University &bull; Arrow Mind Map</span>
+                    <h1 class="text-2xl font-bold text-espresso-900"> Courses </h1>
+                    <p class="text-xs text-espresso-600 mt-1">Click either unlocked course on the right (SOe103 or SOe104) to open its PDF file.</p>
+                </div>
+
+                <!-- Sliding Filter Pill -->
+                <div id="filterBar" class="relative inline-flex rounded-lg border border-espresso-200 bg-sun-100 p-1 w-fit">
+                    <div id="filterIndicator" aria-hidden="true" class="absolute top-1 bottom-1 left-1 rounded-md bg-espresso-900 shadow-sm transition-all duration-300 ease-out"></div>
+                    <button type="button" data-filter="all" class="course-filter-btn relative z-10 px-3.5 py-1.5 rounded-md font-bold text-xs text-sun-50 transition-colors duration-200">All (18)</button>
+                    <button type="button" data-filter="available" class="course-filter-btn relative z-10 px-3.5 py-1.5 rounded-md font-bold text-xs text-espresso-700 transition-colors duration-200">PDF Ready (2)</button>
+                    <button type="button" data-filter="upcoming" class="course-filter-btn relative z-10 px-3.5 py-1.5 rounded-md font-bold text-xs text-espresso-700 transition-colors duration-200">Locked (16)</button>
+                </div>
+            </div>
+
+            <!-- DIRECT LEFT-TO-RIGHT ARROW MIND MAP -->
+            <div id="mindMapCanvasWrap" class="relative bg-sun-50/95 rounded-xl p-5 sm:p-8 border border-espresso-200 shadow-sm overflow-hidden">
+
+                <!-- Dynamic SVG Fan-Out Arrows (Desktop/Tablet md+) -->
+                <svg id="mindMapSvg" aria-hidden="true" class="hidden md:block absolute inset-0 w-full h-full pointer-events-none z-0">
+                    <defs>
+                        <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#c97b1e" />
+                        </marker>
+                        <marker id="arrowHighlight" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#7b410a" />
+                        </marker>
+                        <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+                            <path d="M 0 1 L 10 5 L 0 9 z" fill="#bfa784" />
+                        </marker>
+                    </defs>
+                    <g id="mindMapPaths"></g>
+                </svg>
+
+                <!-- Mind Map Layout: LEFT ("Courses") -> DIRECT ARROWS -> RIGHT (18 Course Cards) -->
+                <div class="relative z-10 flex flex-col md:flex-row md:items-start gap-6 md:gap-16 lg:gap-24">
+
+                    <!-- LEFT SIDE: COURSES ROOT NODE -->
+                    <div class="md:w-44 lg:w-48 shrink-0 md:mt-20 flex justify-center md:justify-start">
+                        <div id="mmRootNode" class="w-full max-w-xs md:max-w-none rounded-xl bg-espresso-900 text-sun-50 border-2 border-sun-500 px-6 py-6 shadow-md text-center">
+                            <span class="block text-[10px] font-bold uppercase tracking-widest text-sun-300">B.Ed. EDI</span>
+                            <h2 class="text-2xl font-bold mt-1 tracking-tight">Courses</h2>
+                            <span class="block text-[11px] text-espresso-200 mt-1.5">2 PDF Ready &bull; 16 Locked</span>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT SIDE: ALL 18 COURSES (2 PDF READY AT TOP + 16 LOCKED BELOW) -->
+                    <div class="flex-1 space-y-3 pl-4 md:pl-0 border-l-2 border-sun-500/60 md:border-l-0">
+
+                        <!-- 1. SOe103 (UNLOCKED - OPENS PDF) -->
+                        <button type="button" data-status="available" onclick="openBookModal('Inclusive education and intercultural education (SOe103)', 'wai-journal-1.pdf')" class="mindmap-node swirl-node-wrap w-full text-left cursor-pointer group">
+                            <div class="swirl-node-face px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div class="space-y-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-sun-100 text-sun-700">SOe103</span>
+                                        <span class="inline-flex items-center gap-1 text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-sun-600 text-sun-50">
+                                            <i class="fa-solid fa-file-pdf"></i>
+                                            <span>Available PDF</span>
+                                        </span>
+                                    </div>
+                                    <h3 class="text-base font-bold text-espresso-900 group-hover:text-sun-700 transition-colors">
+                                        Inclusive education and intercultural education
+                                    </h3>
+                                    <p class="text-xs text-espresso-600">
+                                        Foundations of inclusive pedagogy, barrier identification, intercultural dialogue, and equity frameworks.
+                                    </p>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sun-100 text-[11px] font-bold uppercase tracking-wider text-sun-700 shrink-0 group-hover:bg-sun-500 group-hover:text-sun-50 transition-colors">
+                                    <span>Open PDF</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </span>
+                            </div>
+                        </button>
+
+                        <!-- 2. SOe104 (UNLOCKED - OPENS PDF) -->
+                        <button type="button" data-status="available" onclick="openBookModal('School and educational institution (SOe104)', 'wai-journal-2.pdf')" class="mindmap-node swirl-node-wrap w-full text-left cursor-pointer group">
+                            <div class="swirl-node-face px-5 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <div class="space-y-1">
+                                    <div class="flex flex-wrap items-center gap-2">
+                                        <span class="text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-sun-100 text-sun-700">SOe104</span>
+                                        <span class="inline-flex items-center gap-1 text-[10px] font-bold uppercase px-2 py-0.5 rounded bg-sun-600 text-sun-50">
+                                            <i class="fa-solid fa-file-pdf"></i>
+                                            <span>Available PDF</span>
+                                        </span>
+                                    </div>
+                                    <h3 class="text-base font-bold text-espresso-900 group-hover:text-sun-700 transition-colors">
+                                        School and educational institution
+                                    </h3>
+                                    <p class="text-xs text-espresso-600">
+                                        Exploration of school systems, institutional environments, and classroom diversity through direct observation visits.
+                                    </p>
+                                </div>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-sun-100 text-[11px] font-bold uppercase tracking-wider text-sun-700 shrink-0 group-hover:bg-sun-500 group-hover:text-sun-50 transition-colors">
+                                    <span>Open PDF</span>
+                                    <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                </span>
+                            </div>
+                        </button>
+
+                        <!-- 3. Theory and Methodology of Education (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Theory and Methodology of Education</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Instructional methodology, lesson design, and curriculum adaptation for diverse learners. Planned Contents: Pedagogical Competencies, Lesson Artifacts, Personal Reflection.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 4. Engaging Diversity in Communication with Cultural Others (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Engaging Diversity in Communication with Cultural Others</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Principles of intercultural dialogue, communication dynamics, and collaborative engagement. Planned Contents: Intercultural Competencies, Dialogue Logs, Personal Reflection.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 5. Self-experience preparation for profession (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Self-experience preparation for profession</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Professional self-awareness, personal role boundaries, and reflective readiness for educational support.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 6. Introduction to Project Management and Writing (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Introduction to Project Management and Writing</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Project lifecycle, grant writing, and organizational design for inclusive educational initiatives.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 7. Research in Education (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Research in Education</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Methodologies, qualitative and quantitative data collection, and ethical research frameworks in schools.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 8. Intercultural Pedagogy (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Intercultural Pedagogy</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Pedagogy addressing cultural pluralism, identity dynamics, and intercultural mediation in classrooms.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 9. Practice teaching assistant tutoring OR Practice Teaching Assistant (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Practicum &amp; COIL</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Practicum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Practice teaching assistant tutoring OR Practice Teaching Assistant &ndash; Assisting plus optional courses (including online collaboration with students abroad)</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Field tutoring practice, classroom assistance, Collaborative Online International Learning (COIL), and supervisor evaluations.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 10. Internationalization practices (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Internationalization practices, including online collaboration with students abroad</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Cross-border virtual exchanges, global educational comparisons, and collaborative international team projects.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 11. International Teaching Practice (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Practicum</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Practicum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">International Teaching Practice</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Direct pedagogical immersion in international or cross-cultural educational settings.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 12. Edupreneurship (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Edupreneurship</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Social entrepreneurship models and sustainable non-profit initiatives in education.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 13. Reflective Experiential Learning (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Reflective Experiential Learning</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Deep experiential reflection methodologies and professional competence synthesis.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 14. Project writing (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Project writing</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Structuring, executing, and drafting capstone community projects.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 15. Global learning and social justice plus any optional courses (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Global learning and social justice plus any optional courses</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Human rights education, systemic equity, and global citizenship.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 16. Project completion (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Capstone</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Project completion</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Finalizing graduation projects, thesis writing, and outcome evaluations.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 17. Project presentation and peer-review (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Capstone</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Project presentation and peer-review</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Formal project defense, academic peer feedback, and portfolio synthesis.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                        <!-- 18. Current Approaches and Theories in Education plus optional courses (LOCKED) -->
+                        <div data-status="upcoming" class="mindmap-node rounded-xl px-5 py-3.5 bg-espresso-50 border border-dashed border-espresso-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="flex items-center gap-2 text-[10px] font-bold uppercase text-espresso-500">
+                                    <span>Upcoming Course</span>
+                                    <span>&bull;</span>
+                                    <span>Upcoming Curriculum</span>
+                                </div>
+                                <h3 class="text-sm font-bold text-espresso-800 mt-0.5">Current Approaches and Theories in Education plus optional courses</h3>
+                                <p class="text-xs text-espresso-600 mt-0.5">Advanced contemporary theories, state examination review, and final e-portfolio preparation.</p>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase text-espresso-500 bg-sun-50 px-2.5 py-1 rounded border border-espresso-200 shrink-0 self-start sm:self-center">
+                                <i class="fa-solid fa-lock"></i>
+                                <span>Locked</span>
+                            </span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-between gap-3 pt-2">
+                <button type="button" onclick="navigateTo('about')" class="swirl-btn swirl-btn-light">
+                    <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                        &larr; About Me
+                    </span>
+                </button>
+                <button type="button" onclick="navigateTo('goals')" class="swirl-btn">
+                    <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                        Next: Future Goals &rarr;
+                    </span>
+                </button>
+            </div>
+        </section>
+
+        <!-- =========================================================
+             SECTION 3: FUTURE GOALS
+             ========================================================= -->
+        <section id="page-goals" class="page-view hidden space-y-8">
+            <div class="flex flex-wrap items-center justify-between gap-4 bg-sun-50 rounded-xl px-5 py-3.5 border border-espresso-200 shadow-sm">
+                <button type="button" onclick="navigateTo('home')" class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sun-600 hover:text-espresso-900 transition">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    <span>Back to Home</span>
+                </button>
+                <span class="text-xs font-bold uppercase tracking-widest text-espresso-500">03 &bull; Future Goals</span>
+            </div>
+
+            <div class="bg-sun-50 rounded-xl p-6 sm:p-10 border border-espresso-200 shadow-sm space-y-4">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded bg-espresso-900 text-sun-300 text-[11px] font-bold uppercase tracking-widest">
+                    Career Roadmap &amp; Vision
+                </span>
+                <h1 class="text-2xl sm:text-3xl font-bold text-espresso-900">
+                    Building dependable, inclusive pathways for future learners.
+                </h1>
+                <p class="text-sm sm:text-base text-espresso-700 leading-relaxed max-w-3xl">
+                    My goal is to pair the theoretical foundation from Masaryk University's EDI program with disciplined, real-world execution in schools, youth organizations, and international education initiatives.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Short-Term Goals -->
+                <div class="reveal bg-sun-50 rounded-xl p-6 sm:p-8 border border-espresso-200 shadow-sm space-y-5 border-t-4 border-t-sun-500">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-sun-600">Near-Term (1–2 Years)</span>
+                        <h2 class="text-xl font-bold text-espresso-900 mt-1">Practicum &amp; Field Experience</h2>
+                    </div>
+
+                    <ul class="space-y-4 text-xs sm:text-sm text-espresso-700">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-square-check text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">Teaching Assistantship &amp; Classroom Support</strong>
+                                Gain direct experience supporting teachers and assisting students from diverse linguistic and learning backgrounds.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-square-check text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">International Collaboration (COIL &amp; Practicum)</strong>
+                                Collaborate with international peers and schools to benchmark effective inclusion strategies across borders.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-square-check text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">Community Youth Mentorship</strong>
+                                Contribute to NGO tutoring programs and integration workshops in Brno and wider educational networks.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Long-Term Goals -->
+                <div class="reveal bg-sun-50 rounded-xl p-6 sm:p-8 border border-espresso-200 shadow-sm space-y-5 border-t-4 border-t-espresso-800">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-espresso-600">Long-Term (3–5+ Years)</span>
+                        <h2 class="text-xl font-bold text-espresso-900 mt-1">Leadership &amp; Specialization</h2>
+                    </div>
+
+                    <ul class="space-y-4 text-xs sm:text-sm text-espresso-700">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-arrow-trend-up text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">Inclusive Education Specialist</strong>
+                                Work full-time within international or local school systems designing barrier-free learning support plans.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-arrow-trend-up text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">Educational Program Coordinator</strong>
+                                Manage community or NGO projects advancing educational access and social equity for underserved youth.
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-arrow-trend-up text-sun-500 mt-1"></i>
+                            <div>
+                                <strong class="text-espresso-900 block">Advanced Postgraduate Specialization</strong>
+                                Pursue a Master's degree in Educational Leadership, Special Pedagogy, or Education Policy.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Employer Callout -->
+            <div class="reveal bg-espresso-900 text-sun-50 rounded-xl p-6 sm:p-9 border border-sun-600/40 shadow-md flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-xl">
+                    <span class="text-xs font-bold uppercase tracking-widest text-sun-300">Career &amp; Internship Inquiries</span>
+                    <h2 class="text-xl sm:text-2xl font-bold">Open to Teaching Assistant Roles &amp; Educational Projects</h2>
+                    <p class="text-xs sm:text-sm text-espresso-200">
+                        If your school, institution, or organization is looking for a dedicated collaborator, feel free to get in touch.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-3">
+                    <a href="mailto:waiphyomin818@gmail.com" class="swirl-btn">
+                        <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>Email Wai Phyo Min</span>
+                        </span>
+                    </a>
+                    <button type="button" onclick="navigateTo('about')" class="swirl-btn swirl-btn-light">
+                        <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                            View Profile &amp; Contacts
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap justify-between gap-3">
+                <button type="button" onclick="navigateTo('academics')" class="swirl-btn swirl-btn-light">
+                    <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                        &larr; Academics
+                    </span>
+                </button>
+                <button type="button" onclick="navigateTo('home')" class="swirl-btn">
+                    <span class="swirl-btn-inner text-xs font-bold uppercase tracking-wider">
+                        Back to Home
+                    </span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- PDF VIEWER MODAL -->
+    <div id="bookModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalCourseTitle" onclick="handleBackdropClick(event)" class="fixed inset-0 z-50 bg-espresso-900/80 flex items-center justify-center p-4 opacity-0 invisible pointer-events-none transition-all duration-300 ease-out">
+        <div id="bookModalPanel" class="bg-sun-50 w-full max-w-5xl h-[88vh] rounded-xl overflow-hidden flex flex-col shadow-2xl border border-espresso-200 transform scale-95 translate-y-3 transition-all duration-300 ease-out">
+            <div class="p-4 px-6 border-b border-espresso-200 flex items-center justify-between bg-sun-100 gap-4">
+                <div>
+                    <span class="text-[10px] uppercase tracking-widest font-bold text-sun-600" id="modalCourseBadge">Learning Journal</span>
+                    <h4 class="text-base font-bold text-espresso-900" id="modalCourseTitle">Course Volume</h4>
+                </div>
+                <div class="flex items-center gap-3">
+                    <a id="modalDirectLink" href="#" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-sun-600 hover:underline hidden sm:inline-flex items-center gap-1">
+                        <span>Open PDF File</span>
+                        <i class="fa-solid fa-arrow-up-right-from-square text-[11px]"></i>
+                    </a>
+                    <button type="button" onclick="closeBookModal()" aria-label="Close modal" class="w-8 h-8 rounded-lg bg-espresso-200 hover:bg-sun-500 hover:text-white transition flex items-center justify-center text-espresso-800">
+                        <i class="fa-solid fa-xmark text-sm"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex-1 bg-espresso-100 flex flex-col items-center justify-center p-2 sm:p-4 text-center relative">
+                <object id="modalPdfObject" data="" type="application/pdf" class="w-full h-full rounded-lg overflow-hidden border border-espresso-200">
+                    <embed id="modalPdfEmbed" src="" type="application/pdf" class="w-full h-full">
+                </object>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-espresso-200 py-5 bg-sun-50/90 text-xs text-espresso-600 text-center">
+        <span>Wai Phyo Min &bull; Bachelor in Education for Diversity and Inclusion (EDI) &bull; Masaryk University</span>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script>
+        /* =========================================
+           SUNLIGHT GOLDEN MOTES & RAY PARALLAX
+           ========================================= */
+        (function initSunlightAtmosphere() {
+            const canvas = document.getElementById('sunDustCanvas');
+            const stage = document.getElementById('sunlightStage');
+            if (!canvas || !stage) return;
+
+            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (prefersReducedMotion) return;
+
+            const ctx = canvas.getContext('2d');
+            let width = 0;
+            let height = 0;
+            let dpr = 1;
+            const motes = [];
+            const MOTE_COUNT = 28;
+
+            function resize() {
+                dpr = Math.min(window.devicePixelRatio || 1, 2);
+                width = window.innerWidth;
+                height = window.innerHeight;
+                canvas.width = width * dpr;
+                canvas.height = height * dpr;
+                ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            resize();
+            window.addEventListener('resize', resize);
+
+            for (let i = 0; i < MOTE_COUNT; i++) {
+                motes.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    r: 1.1 + Math.random() * 2.2,
+                    vx: 0.16 + Math.random() * 0.25,
+                    vy: 0.20 + Math.random() * 0.30,
+                    phase: Math.random() * Math.PI * 2
+                });
+            }
+
+            let targetShiftX = 0;
+            let currentShiftX = 0;
+            window.addEventListener('pointermove', (e) => {
+                targetShiftX = ((e.clientX / width) - 0.5) * 20;
+            }, { passive: true });
+
+            function tick() {
+                if (!document.hidden) {
+                    currentShiftX += (targetShiftX - currentShiftX) * 0.04;
+                    stage.style.transform = `translate3d(${currentShiftX}px, 0, 0)`;
+
+                    ctx.clearRect(0, 0, width, height);
+                    for (let i = 0; i < motes.length; i++) {
+                        const m = motes[i];
+                        m.x += m.vx;
+                        m.y += m.vy;
+                        m.phase += 0.018;
+
+                        if (m.x > width + 10) m.x = -10;
+                        if (m.y > height + 10) m.y = -10;
+
+                        const alpha = 0.55 * (0.35 + 0.65 * Math.sin(m.phase));
+                        ctx.fillStyle = `rgba(255, 250, 224, ${alpha})`;
+                        ctx.beginPath();
+                        ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                        ctx.fill();
+                    }
+                }
+                requestAnimationFrame(tick);
+            }
+            requestAnimationFrame(tick);
+        })();
+
+        /* =========================================
+           DIRECT FAN-OUT ARROW MIND MAP ENGINE
+           Courses (left) ---> Each Course (right)
+           ========================================= */
+        let activeMindMapFilter = 'all';
+
+        function drawMindMapArrows() {
+            const wrap = document.getElementById('mindMapCanvasWrap');
+            const svg = document.getElementById('mindMapSvg');
+            const pathsGroup = document.getElementById('mindMapPaths');
+            const rootNode = document.getElementById('mmRootNode');
+
+            if (!wrap || !svg || !pathsGroup || !rootNode) return;
+            if (document.getElementById('page-academics').classList.contains('hidden')) return;
+            if (window.innerWidth < 768) {
+                pathsGroup.innerHTML = '';
+                return;
+            }
+
+            const wrapRect = wrap.getBoundingClientRect();
+            if (wrapRect.width === 0 || wrapRect.height === 0) return;
+
+            svg.setAttribute('viewBox', `0 0 ${wrapRect.width} ${wrapRect.height}`);
+            pathsGroup.innerHTML = '';
+
+            const r1 = rootNode.getBoundingClientRect();
+            const x1 = r1.right - wrapRect.left;
+            const y1 = r1.top + r1.height / 2 - wrapRect.top;
+
+            const nodes = document.querySelectorAll('#mindMapCanvasWrap .mindmap-node');
+            nodes.forEach((nodeEl, idx) => {
+                const r2 = nodeEl.getBoundingClientRect();
+                const x2 = r2.left - wrapRect.left - 5;
+                const y2 = r2.top + r2.height / 2 - wrapRect.top;
+
+                const cx1 = x1 + (x2 - x1) * 0.42;
+                const cx2 = x1 + (x2 - x1) * 0.65;
+
+                const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+                path.setAttribute('d', `M ${x1} ${y1} C ${cx1} ${y1}, ${cx2} ${y2}, ${x2} ${y2}`);
+                path.setAttribute('fill', 'none');
+                path.setAttribute('class', 'mindmap-path');
+
+                const status = nodeEl.getAttribute('data-status');
+                const nodeId = `course-${idx}`;
+                nodeEl.dataset.nodeId = nodeId;
+                path.dataset.nodeId = nodeId;
+                path.dataset.status = status;
+
+                const isAvailable = status === 'available';
+                const dimmed = activeMindMapFilter !== 'all' && status !== activeMindMapFilter;
+
+                if (isAvailable) {
+                    path.setAttribute('stroke', '#c97b1e');
+                    path.setAttribute('stroke-width', '2.5');
+                    path.setAttribute('marker-end', 'url(#arrowGold)');
+                } else {
+                    path.setAttribute('stroke', '#bfa784');
+                    path.setAttribute('stroke-width', '1.6');
+                    path.setAttribute('stroke-dasharray', '5 4');
+                    path.setAttribute('marker-end', 'url(#arrowMuted)');
+                }
+
+                path.setAttribute('opacity', dimmed ? '0.2' : (isAvailable ? '0.95' : '0.72'));
+                pathsGroup.appendChild(path);
+            });
+        }
+
+        // Hovering a course highlights its arrow from "Courses"
+        document.querySelectorAll('#mindMapCanvasWrap .mindmap-node').forEach((nodeEl) => {
+            nodeEl.addEventListener('mouseenter', () => {
+                const nodeId = nodeEl.dataset.nodeId;
+                document.querySelectorAll('#mindMapPaths .mindmap-path').forEach((p) => {
+                    if (p.dataset.nodeId === nodeId) {
+                        p.setAttribute('stroke', '#7b410a');
+                        p.setAttribute('stroke-width', '3');
+                        p.setAttribute('opacity', '1');
+                        p.removeAttribute('stroke-dasharray');
+                        p.setAttribute('marker-end', 'url(#arrowHighlight)');
+                    }
+                });
+            });
+            nodeEl.addEventListener('mouseleave', () => drawMindMapArrows());
+        });
+
+        if ('ResizeObserver' in window) {
+            const mmWrap = document.getElementById('mindMapCanvasWrap');
+            if (mmWrap) {
+                new ResizeObserver(() => drawMindMapArrows()).observe(mmWrap);
+            }
+        }
+        window.addEventListener('resize', drawMindMapArrows);
+
+        /* =========================================
+           PAPER AIRPLANE PHOTO DELIVERY TRIGGER
+           ========================================= */
+        function replayPhotoFlight() {
+            const stage = document.getElementById('photoDeliveryStage');
+            if (!stage) return;
+            stage.classList.remove('is-flying');
+            void stage.offsetWidth;
+            stage.classList.add('is-flying');
+        }
+
+        /* =========================================
+           MULTI-PAGE NAVIGATION (HOME + 3 BLOCKS)
+           ========================================= */
+        const validPages = ['home', 'about', 'academics', 'goals'];
+        const pageSections = {
+            home: document.getElementById('page-home'),
+            about: document.getElementById('page-about'),
+            academics: document.getElementById('page-academics'),
+            goals: document.getElementById('page-goals')
+        };
+
+        let revealObserver = null;
+
+        function initScrollReveals(container) {
+            if (revealObserver) revealObserver.disconnect();
+            const reveals = container.querySelectorAll('.reveal');
+
+            if ('IntersectionObserver' in window) {
+                revealObserver = new IntersectionObserver((entries, obs) => {
+                    entries.forEach((entry) => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                            obs.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.06, rootMargin: '0px 0px -20px 0px' });
+
+                reveals.forEach((el) => {
+                    el.classList.remove('is-visible');
+                    revealObserver.observe(el);
+                });
+            } else {
+                reveals.forEach((el) => el.classList.add('is-visible'));
+            }
+        }
+
+        function navigateTo(pageName, pushHash = true) {
+            const target = validPages.includes(pageName) ? pageName : 'home';
+
+            if (pushHash && window.location.hash !== '#' + target) {
+                history.pushState(null, '', '#' + target);
+            }
+
+            Object.entries(pageSections).forEach(([key, sec]) => {
+                if (!sec) return;
+                if (key === target) {
+                    sec.classList.remove('hidden');
+                    sec.classList.remove('active-page');
+                    void sec.offsetWidth;
+                    sec.classList.add('active-page');
+                } else {
+                    sec.classList.add('hidden');
+                    sec.classList.remove('active-page');
+                }
+            });
+
+            document.querySelectorAll('[data-page]').forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('data-page') === target);
+            });
+
+            window.scrollTo({ top: 0, behavior: 'instant' });
+            updateScrollProgress();
+            initScrollReveals(pageSections[target]);
+
+            if (target === 'about') {
+                requestAnimationFrame(() => replayPhotoFlight());
+            }
+
+            if (target === 'academics') {
+                requestAnimationFrame(() => {
+                    const activeBtn = document.querySelector('.course-filter-btn.text-sun-50');
+                    if (activeBtn) moveFilterIndicator(activeBtn);
+                    drawMindMapArrows();
+                });
+            }
+        }
+
+        window.addEventListener('hashchange', () => {
+            const hash = window.location.hash.replace('#', '');
+            navigateTo(validPages.includes(hash) ? hash : 'home', false);
+        });
+
+        window.addEventListener('DOMContentLoaded', () => {
+            const initialHash = window.location.hash.replace('#', '');
+            navigateTo(validPages.includes(initialHash) ? initialHash : 'home', false);
+        });
+
+        /* =========================================
+           MOBILE MENU & SCROLL PROGRESS
+           ========================================= */
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        function toggleMobileMenu(force) {
+            const show = typeof force === 'boolean' ? force : mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden', !show);
+        }
+
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+        }
+
+        const scrollProgress = document.getElementById('scrollProgress');
+        function updateScrollProgress() {
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (window.scrollY / docHeight) * 100 : 0;
+            scrollProgress.style.width = Math.min(100, Math.max(0, progress)) + '%';
+        }
+        window.addEventListener('scroll', () => requestAnimationFrame(updateScrollProgress), { passive: true });
+
+        /* =========================================
+           SLIDING FOCUS FILTER (MIND MAP)
+           ========================================= */
+        const filterButtons = document.querySelectorAll('.course-filter-btn');
+        const filterIndicator = document.getElementById('filterIndicator');
+        const mindMapNodes = document.querySelectorAll('#mindMapCanvasWrap .mindmap-node');
+
+        function moveFilterIndicator(activeBtn) {
+            if (!activeBtn || !filterIndicator) return;
+            filterIndicator.style.width = `${activeBtn.offsetWidth}px`;
+            filterIndicator.style.transform = `translateX(${activeBtn.offsetLeft - 4}px)`;
+        }
+
+        window.addEventListener('resize', () => {
+            const active = document.querySelector('.course-filter-btn.text-sun-50');
+            if (active && !pageSections.academics.classList.contains('hidden')) {
+                moveFilterIndicator(active);
+            }
+        });
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                activeMindMapFilter = btn.getAttribute('data-filter');
+
+                filterButtons.forEach((b) => {
+                    b.classList.remove('text-sun-50');
+                    b.classList.add('text-espresso-700');
+                });
+                btn.classList.add('text-sun-50');
+                btn.classList.remove('text-espresso-700');
+                moveFilterIndicator(btn);
+
+                mindMapNodes.forEach((node) => {
+                    const status = node.getAttribute('data-status');
+                    if (activeMindMapFilter === 'all' || status === activeMindMapFilter) {
+                        node.classList.remove('diagram-dimmed');
+                    } else {
+                        node.classList.add('diagram-dimmed');
+                    }
+                });
+
+                drawMindMapArrows();
+            });
+        });
+
+        /* =========================================
+           PDF MODAL & EMAIL HELPERS
+           ========================================= */
+        const bookModal = document.getElementById('bookModal');
+        const bookModalPanel = document.getElementById('bookModalPanel');
+        const modalPdfObject = document.getElementById('modalPdfObject');
+        const modalPdfEmbed = document.getElementById('modalPdfEmbed');
+        const modalDirectLink = document.getElementById('modalDirectLink');
+        let modalOpen = false;
+
+        function openBookModal(title, pdfPath) {
+            const file = pdfPath || 'wai-journal-1.pdf';
+            document.getElementById('modalCourseTitle').textContent = title;
+            modalDirectLink.href = file;
+            modalPdfObject.data = file;
+            modalPdfEmbed.setAttribute('src', file);
+
+            modalOpen = true;
+            bookModal.setAttribute('aria-hidden', 'false');
+            bookModal.classList.remove('opacity-0', 'invisible', 'pointer-events-none');
+            bookModal.classList.add('opacity-100', 'visible', 'pointer-events-auto');
+            bookModalPanel.classList.remove('scale-95', 'translate-y-3');
+            bookModalPanel.classList.add('scale-100', 'translate-y-0');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function closeBookModal() {
+            modalOpen = false;
+            bookModal.setAttribute('aria-hidden', 'true');
+            bookModal.classList.add('opacity-0', 'invisible', 'pointer-events-none');
+            bookModal.classList.remove('opacity-100', 'visible', 'pointer-events-auto');
+            bookModalPanel.classList.add('scale-95', 'translate-y-3');
+            bookModalPanel.classList.remove('scale-100', 'translate-y-0');
+            document.body.classList.remove('overflow-hidden');
+
+            setTimeout(() => {
+                if (!modalOpen) {
+                    modalPdfObject.data = '';
+                    modalPdfEmbed.setAttribute('src', '');
+                    modalDirectLink.href = '#';
+                }
+            }, 300);
+        }
+
+        function handleBackdropClick(event) {
+            if (event.target === bookModal) closeBookModal();
+        }
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modalOpen) closeBookModal();
+        });
+
+        function copyEmail(email) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(email).then(() => {
+                    triggerToast('Email copied to clipboard');
+                }).catch(() => {
+                    triggerToast('Email: ' + email);
+                });
+            } else {
+                triggerToast('Email: ' + email);
+            }
+        }
+
+        function triggerToast(msg) {
+            const toast = document.getElementById('toastNotification');
+            const message = document.getElementById('toastMessage');
+            message.textContent = msg;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            toast.classList.add('translate-y-0', 'opacity-100');
+
+            setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+                toast.classList.remove('translate-y-0', 'opacity-100');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
